@@ -37,3 +37,9 @@ context 가 파괴되면 OpenGL 또한 파괴된다.
 OpenGL 3.2 이상의 API 를 사용하려면 GLEW 를 새용해야한다고한다.
 ```
 ### 그래서 나 뭘로 써야되??? 
+
+- [세팅1](https://manufacture.tistory.com/5)
+- [세팅2](https://webnautes.tistory.com/1102)
+- [세팅3](https://webnautes.tistory.com/1103)
+glew, glfw 현재 환경 64 비트에 맞게 다운로드하고 라이브러리, 헤더파일 프로젝트에 넣기
+경로 설정 해주기
