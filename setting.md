@@ -43,3 +43,22 @@ OpenGL 3.2 이상의 API 를 사용하려면 GLEW 를 새용해야한다고한�
 - [세팅3](https://webnautes.tistory.com/1103)
 glew, glfw 현재 환경 64 비트에 맞게 다운로드하고 라이브러리, 헤더파일 프로젝트에 넣기
 경로 설정 해주기
+
+
+# vscode
+
+- 개인적으로 visual studio 보다 vscode 가 더 사용하기 편해서 사용
+
+### CMake
+- CMAKE_MINIMUM_REQUIRED()
+> cmake 에서 사용되는 최소 버전
+
+- SET( <변수이름> <값> )
+> cmake file 에서 사용되는 변수를 지정할 수 있음  
+> ${변수이름} 으로 사용  
+
+- PROJECT(<프로젝트이름>)
+> 프로젝트의 이름을 설정  
+
+- SET( <값> )
+> 
